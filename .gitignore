@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+
+# API key — never commit this
+src/config.js
